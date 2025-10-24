@@ -51,11 +51,12 @@ python -m pytest --cov=main --cov-report=term-missing
 
 1. Add the QR code image that links to your own GitHub homepage that you generate to the readme.md file, so that it appears below.
 
-PUT YOUR QR CODE IMAGE HERE
+![alt text](image.png)
 
 2.  Add an image of viewing the log of successfully creating the QR code below.
 
-PUT YOUR LOG IMAGE HERE
+2025-10-24 14:17:11,985 - INFO - QR code successfully saved to /home/samuel/school-projects/improved-qr-docker-2024/qr_codes/QRCode_20251024141711.png
+
 ## Lesson Video
 
 1.  [Scaling and Backend Software Engineering](https://youtu.be/v3LxCmYQVS4)
